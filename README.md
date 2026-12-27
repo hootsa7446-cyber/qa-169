@@ -16,3 +16,8 @@ parking fee calculator.
 - Parking code validation
 - testing
 - Documentation
+
+## Installation
+
+Install pytest:
+python -m install pytest
